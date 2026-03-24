@@ -16,7 +16,6 @@ import java.time.Duration;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Objects;
-import java.util.stream.Collectors;
 
 import static org.junit.jupiter.api.Assertions.*;
 
@@ -64,7 +63,7 @@ public class SeleniumTests {
     @Test
     void openBrowser() {
         driver.get(BASE_URL);
-        assertTrue(Objects.requireNonNull(driver.getTitle()).toLowerCase().contains("playtech"));
+        assertTrue(driver.getTitle().toLowerCase().contains("playtech"));
     }
 
     @Order(2)
